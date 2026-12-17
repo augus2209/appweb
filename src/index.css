@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+/*
+  Tailwind v4 solo genera utilidades (bg-brand-500, text-primary-700...)
+  si las variables se llaman --color-<nombre>-<tono>, en minúsculas y SIN espacios.
+  Escala de luminosidad: 50=95% · 100=90% · 200=80% · 300=70% · 400=60% · 500=50%
+      600=40% · 700=30% · 800=20% · 900=10% · 950=5%
+*/
+@theme static {
+  /* Brand (azul-violeta, tu "Color Primary" 227°) */
+  --color-brand-50: hsl(227, 54%, 95%);
+  --color-brand-100: hsl(227, 54%, 90%);
+  --color-brand-200: hsl(227, 54%, 80%);
+  --color-brand-300: hsl(227, 54%, 70%);
+  --color-brand-400: hsl(227, 54%, 60%);
+  --color-brand-500: hsl(227, 54%, 50%);
+  --color-brand-600: hsl(227, 54%, 40%);
+  --color-brand-700: hsl(227, 54%, 30%);
+  --color-brand-800: hsl(227, 54%, 20%);
+  --color-brand-900: hsl(227, 54%, 10%);
+  --color-brand-950: hsl(227, 54%, 5%);
+
+  /* Texto (231°) */
+  --color-text-600: hsl(231, 53%, 40%);
+  --color-text-700: hsl(231, 53%, 30%);
+  --color-text-800: hsl(231, 53%, 20%);
+  --color-text-900: hsl(231, 53%, 10%);
+  --color-text-950: hsl(231, 54%, 5%);
+
+  /* Background (verde 147°) */
+  --color-background-50: hsl(147, 69%, 95%);
+  --color-background-100: hsl(147, 69%, 90%);
+  --color-background-200: hsl(147, 69%, 80%);
+  --color-background-300: hsl(147, 69%, 70%);
+  --color-background-400: hsl(147, 69%, 60%);
+  --color-background-500: hsl(147, 69%, 50%);
+  --color-background-600: hsl(147, 69%, 40%);
+  --color-background-700: hsl(147, 69%, 30%);
+  --color-background-800: hsl(147, 69%, 20%);
+  --color-background-900: hsl(147, 69%, 10%);
+  --color-background-950: hsl(147, 69%, 5%);
+
+  /* Primary (amarillo 48°) */
+  --color-primary-50: hsl(48, 100%, 95%);
+  --color-primary-100: hsl(48, 100%, 90%);
+  --color-primary-200: hsl(48, 100%, 80%);
+  --color-primary-300: hsl(48, 100%, 70%);
+  --color-primary-400: hsl(48, 100%, 60%);
+  --color-primary-500: hsl(48, 100%, 50%);
+  --color-primary-600: hsl(48, 100%, 40%);
+  --color-primary-700: hsl(48, 100%, 30%);
+  --color-primary-800: hsl(48, 100%, 20%);
+  --color-primary-900: hsl(48, 100%, 10%);
+  --color-primary-950: hsl(46, 100%, 5%);
+
+  /* Secondary (azul 219°) — asumo la misma escala que el resto */
+  --color-secondary-50: hsl(219, 77%, 95%);
+  --color-secondary-100: hsl(219, 77%, 90%);
+  --color-secondary-200: hsl(219, 77%, 80%);
+  --color-secondary-300: hsl(219, 77%, 70%);
+  --color-secondary-400: hsl(219, 77%, 60%);
+  --color-secondary-500: hsl(219, 77%, 50%);
+  --color-secondary-600: hsl(219, 77%, 40%);
+  --color-secondary-700: hsl(219, 77%, 30%);
+  --color-secondary-800: hsl(219, 77%, 20%);
+  --color-secondary-900: hsl(219, 77%, 10%);
+  --color-secondary-950: hsl(219, 77%, 5%);
+}
